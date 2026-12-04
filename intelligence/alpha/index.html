@@ -1,185 +1,32 @@
 <!DOCTYPE HTML>
 <html lang="en">
    <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="robots" content="noindex, follow">
+      <link rel="canonical" href="https://zerodayengineering.com/intelligence/">
+      <meta http-equiv="refresh" content="0; url=/intelligence/#alpha">
+      <title>Redirecting — Zero Day Engineering</title>
       <!-- Google tag (gtag.js) -->
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-RBMCFM6G1Z"></script>
       <script>
          window.dataLayer = window.dataLayer || [];
          function gtag(){dataLayer.push(arguments);}
          gtag('js', new Date());
-
          gtag('config', 'G-RBMCFM6G1Z');
+         gtag('event', 'redirect_thunk', {
+            from_path: '/intelligence/alpha/index.html',
+            to_path: '/intelligence/#alpha',
+            referrer: document.referrer || '(direct)'
+         });
       </script>
-      <!--Meta Tags-->
-      <meta charset="utf-8">
-      <meta http-equiv="X-UA-Compatible" content="IE=edge">
-      <meta name="viewport" content="width=device-width, initial-scale=1">
-      <meta name="description" content="Alpha Intelligence. Exploit alerts, deep technical analysis, and apex offensive judgment for defensive decision makers."/>
-      <meta name="keywords" content="threat intelligence, 0-day alerts, exploit intelligence, Zero Day Engineering, Alpha"/>
-      <meta name="author" content="Alisa Esage"/>
-      <base href="../../">
-      <!--Favicons-->
-      <link rel="shortcut icon" href="/images/favicon.png">
-      <!--Page Title-->
-      <title>Alpha Intelligence — Zero Day Engineering</title>
-      <!-- Stylesheets -->
-      <link rel="stylesheet" href="/css/bootstrap.min.css">
-      <link rel="stylesheet" href="/css/animate.min.css">
-      <link rel="stylesheet" href="/css/owl.carousel.min.css">
-      <link rel="stylesheet" href="/css/aos.css"/>
-      <link rel="stylesheet" href="/css/font-awesome.min.css">
-      <link rel="stylesheet" href="/css/style.css?v=20260819">
+      <script>
+         // JS fallback in case meta-refresh is blocked.
+         window.location.replace('/intelligence/#alpha');
+      </script>
    </head>
-   <body data-spy="scroll" data-target=".site-nav-target" data-offset="200">
-
-      <canvas id="snow" style="position:fixed; top:0; left:0; width:100vw; height:100vh;pointer-events:none;z-index:9999;"></canvas>
-
-      <div class="loader desktop-only">
-         <div class="intro">
-            <div class="intro-title"><img src="/images/logo-large-black.png" class="logo-img light-logo img-fluid" alt=""></div>
-         </div>
-      </div>
-
-      <script src="/js/nav-mobile.js"></script>
-<div class="site-wrap">
-         <div class="site-inner">
-
-            <script src="/js/nav-main.js"></script>
-<div class="section-page">
-               <div class="container">
-                  <div class="row">
-                     <div class="col-lg-12">
-                        <div class="content-hero text-center" data-aos="fade-left" data-aos-duration="1000">
-                           <h1 class="h-title" id="quote">Alpha Intelligence</h1>
-                           <p>Zero Day Engineering</p>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-
-            <!-- Introduction -->
-            <div class="section">
-               <div class="container">
-                  <div class="row justify-content-center">
-                     <div class="col-lg-10">
-                        <p>As AI accelerates both exploit development and defensive automation, the vulnerability landscape becomes harder to navigate.</p>
-                        <p>Alpha Exploit Intelligence is a quarterly membership offering the systems to discern real risk from hype, enabled by expert judgement of a frontier exploit engineer.</p>
-                        <p>This isn't threat monitoring. Threat monitoring is overcomplicated dashboards, AI-generated summaries, generic copy-pasted information and anonymous analysts. Alpha Exploit Intelligence is curated insights, actionable briefings, and access to the offensive thinking of a named vulnerability researcher – a seat at the frontier of offensive exploit research.</p>
-                        <p>We cover core stacks with consistent exploit exposure – browsers, hypervisors, kernels, office software; emerging foundational stacks – AI infrastructure, crypto protocols and smart contracts; and our picks.</p>
-                        <p>We work with senior security decision makers, founders of security-critical companies, and individual principals with skin in the game.</p>
-                        <div class="text-right"><a class="btn-draw btn--white cursor-item mt-4" href="/intelligence/index.html"><span class="btn-draw__text"><span>Tiers</span></span></a></div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-
-            <!-- Selling points -->
-            <div class="section" id="alpha-points">
-               <div class="container">
-
-                  <div class="row mb-100 justify-content-center">
-                     <div class="col-lg-5">
-                        <p><a target="_blank" href="https://x.com/zerodayalpha/status/2000479954858049874"><img class="img-fluid mb-2" src="/images/publicity/zerodayalpha-safari-angle-alert.png" alt="0-Day Alert: Apple Safari/WebKit full-chain, same ANGLE bug as Chrome — @zerodayalpha"></a></p>
-                        <p><a target="_blank" href="https://x.com/zerodayalpha/status/1999423810400120944"><img class="img-fluid" src="/images/publicity/zerodayalpha-chrome-angle-alert.png" alt="0-Day Alert: Google Chrome ANGLE/WebGL sandbox escape — @zerodayalpha"></a></p>
-                     </div>
-                     <div class="col-lg-6">
-                        <h3>Deep Insights</h3>
-                        <p>We watch actively exploited and likely exploitable vulnerabilities in critical software, and share what matters &mdash; with technical reading not present in public sources, corrected for hype and AI noise.</p>
-                     </div>
-                  </div>
-
-                  <div class="row mb-100 justify-content-center">
-                     <div class="col-lg-6">
-                        <h3>Frontier Expertise</h3>
-                        <p>We send a weekly low-pressure podcast covering the past week's signals, and bi-weekly analytical deep-dives in text, such as <a target="_blank" class="underline" href="/insights/index.html">0-day insights</a>; with a strategic interpretation from the senior offensive expert.</p>
-                     </div>
-                     <div class="col-lg-5">
-                        <p><a target="_blank" href="/research/chrome-exploit-mitigations/"><img class="img-fluid" src="/research/chrome-exploit-mitigations/images/chrome_security_architecture_bug_map.svg" alt="Chrome security architecture with bug locations and mitigations, by Alisa Esage"></a></p>
-                     </div>
-                  </div>
-
-                  <div class="row mb-100 justify-content-center">
-                     <div class="col-lg-5">
-                        <p><img class="img-fluid" src="/images/publicity/alisa-hitbxphdays2024.jpg" alt="Live briefing led by Alisa Esage — HITB x PhDays 2024"></p>
-                     </div>
-                     <div class="col-lg-6">
-                        <h3>Monthly Briefing</h3>
-                        <p>A monthly group call with the principal who will review the current trends and outbreaks, highlight what matters, walk through the exploit code, and answer individual questions in the Q&amp;A session. </p>
-                     </div>
-                  </div>
-
-                  <div class="row mb-100 justify-content-center">
-                     <div class="col-lg-6">
-                        <h3>Ask an Exploit Engineer</h3>
-                        <p>Ongoing asynchronous access to <a target="_blank" class="underline" href="/about.html#founder">advanced offensive mindset</a> for your defensive challenges – group-based and in a private channel.</p>
-                     </div>
-                     <div class="col-lg-5">
-                        <p><img class="img-fluid" src="/images/publicity/BlackHatAsia2025_3.jpg" alt="Asynchronous Q&A with Alisa Esage"></p>
-                     </div>
-                  </div>
-
-                  <div class="row mb-100 justify-content-center">
-                     <div class="col-lg-5">
-                        <p><img class="img-fluid" src="/images/ascii-flower.png" alt="0-Day Watch — exploit-tracking workbench"></p>
-                     </div>
-                     <div class="col-lg-6">
-                        <h3>Landscape View</h3>
-                        <p>Experimental access to the exploit-tracking workbench behind the signals &mdash; the researcher's own tool, opened to subscribers.</p>
-                     </div>
-                  </div>
-
-                  <div class="row mb-100 justify-content-center">
-                     <div class="col-lg-6">
-                        <h3>Open Methodology</h3>
-                        <p>The reasoning behind each insight, shown openly &mdash; so the judgment process becomes a learned skill, not a black box.</p>
-                     </div>
-                     <div class="col-lg-5">
-                        <p><img class="img-fluid" src="/images/desktop2023.png" alt="Get Smarter — Alpha Exploit Intelligence"></p>
-                     </div>
-                  </div>
-
-                  <!-- CTA -->
-                  <div class="row justify-content-center">
-                     <div class="col-lg-10 text-center">
-                        <p class="mt-5 mb-0">
-                           <a class="btn-outline" href="/application-form.html">Apply</a>
-                        </p>
-                        <p style="margin-top:32px;">Or <a class="underline" href="/contact.html">talk with us</a></p>
-                        <p style="margin-top:60px;">PS. You don't need more data. You need one honest voice.</p>
-                     </div>
-                  </div>
-
-               </div>
-            </div>
-
-            <script src="/js/footer.js"></script>
-<div class="circular-text">
-               <span id="rotated">1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 •</span>
-            </div>
-         </div>
-      </div>
-
-      <a id="back-to-top" href="#" class="cursor-item"><i class="fa fa-chevron-up"></i></a>
-      <div class="cursor"></div>
-      <div class="cursor-follower"></div>
-
-      <script src="/js/query-3.4.1.min.js"></script>
-      <script src="/js/bootstrap.min.js"></script>
-      <script src="/js/aos.js"></script>
-      <script src="/js/owl.carousel.min.js"></script>
-      <script src="/js/isotope.pkgd.min.js"></script>
-      <script src="/js/imagesloaded.pkgd.min.js"></script>
-      <script src="/js/three.min.js"></script>
-      <script src="/js/anime.min.js"></script>
-      <script src="/js/TweenMax.min.js"></script>
-      <script src="/js/jquery.waypoints.min.js"></script>
-      <script src="/js/circletype.min.js"></script>
-      <script src="/js/hover-effect.umd.js"></script>
-      <script src="/js/gsap.min.js"></script>
-      <script src="/js/ScrollMagic.min.js"></script>
-      <script src="/js/scrollmagic.animation.gsap.min.js"></script>
-      <script src="/js/custom.js"></script>
-   <script src="/js/newsletter.js?v=20260819"></script>
+   <body>
+      <p>This page has moved. If you are not redirected automatically, <a href="/intelligence/#alpha">continue here</a>.</p>
    </body>
 </html>

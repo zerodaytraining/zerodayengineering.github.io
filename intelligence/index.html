@@ -14,12 +14,13 @@
       <meta charset="utf-8">
       <meta http-equiv="X-UA-Compatible" content="IE=edge">
       <meta name="viewport" content="width=device-width, initial-scale=1">
-      <meta name="description" content="ZDE Intelligence — single-source threat intelligence filtered by 25 years of offensive security work."/>
-      <base href="../">
+      <meta name="description" content="Independent exploit intelligence and advanced security research for organizations operating at the technological frontier. Engagements directly with Alisa Esage."/>
+      <meta name="author" content="Alisa Esage"/>
       <link rel="shortcut icon" href="/images/favicon.png">
       <title>Intelligence — Zero Day Engineering</title>
       <link rel="stylesheet" href="/css/bootstrap.min.css">
       <link rel="stylesheet" href="/css/animate.min.css">
+      <link rel="stylesheet" href="/css/aos.css"/>
       <link rel="stylesheet" href="/css/font-awesome.min.css">
       <link rel="stylesheet" href="/css/style.css?v=20260825">
    </head>
@@ -32,21 +33,21 @@
             <div class="intro-title"><img src="/images/logo-large-black.png" class="logo-img light-logo img-fluid" alt=""></div>
          </div>
       </div>
-      <!-- preloader End --> 
+      <!-- preloader End -->
 
       <canvas id="snow" style="position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:9999;"></canvas>
 
       <script src="/js/nav-mobile.js"></script>
-<div class="site-wrap">
+      <div class="site-wrap">
          <div class="site-inner">
 
             <script src="/js/nav-main.js"></script>
-<div class="section-page">
+            <div class="section-page">
                <div class="container">
                   <div class="row">
                      <div class="col-lg-12">
-                        <div class="content-hero text-center">
-                           <h1 class="h-title">Intelligence</h1>
+                        <div class="content-hero text-center" data-aos="fade-left" data-aos-duration="1000">
+                           <h1 class="h-title" id="quote">Intelligence</h1>
                            <p>Zero Day Engineering</p>
                         </div>
                      </div>
@@ -57,81 +58,78 @@
             <div class="section">
                <div class="container">
 
-                  <div class="row mb-5">
-                     <div class="col-lg-2">
-                        <h3 class="section-title">About</h3>
+                  <!-- Intro + portrait -->
+                  <div class="row mb-100">
+                     <div class="col-lg-4">
+                        <img class="img-fluid" src="/images/alisa-white.jpg" alt="Alisa Esage">
                      </div>
-                     <div class="col-lg-10">
-                        <p class="font-weight-light mb-0">Independent briefing on emerging threats and applied exploit research.<br>Structured access to world class <a class="underline" target="_blank" href="/about.html#founder">expert practitioner</a>'s mindset for scoped on-demand advisory.<br>Live ongoing insights and analysis from our <a class="underline" target="_blank" href="/research">research labs</a>.</p>
+                     <div class="col-lg-8">
+                        <p>I conduct independent research into advanced exploitation, emerging attack surfaces and the evolution of offensive capabilities.</p>
+                        <p>Through Zero Day Engineering, I maintain a select number of institutional intelligence relationships, structured across three levels of engagement.</p>
+                        <p>All engagements are directly with me.</p>
+                        <p>All engagements include a weekly 1:1 call with me, bounded email correspondence, and a fixed amount of research hours reserved per client.</p>
+                        <p>All applications are subject to eligibility approval and company checks for security reasons. Anonymous applications will not be attended.</p>
                      </div>
                   </div>
 
                   <div class="tier-grid">
 
                      <!-- ALPHA -->
-                     <div class="tier-card">
+                     <div class="tier-card" id="alpha">
                         <span class="tier-symbol">α</span>
-                        <div class="tier-name"><a href="/intelligence/alpha/index.html">Alpha &mdash; Exploit Intelligence</a></div>
+                        <div class="tier-name">Alpha Intelligence</div>
 
-                        <div class="tier-price-block"></div>
+                        <div class="tier-price-block">Quarterly retainer · $25,000</div>
 
-                        <div class="tier-actions">
-                           <a href="/application-form.html" class="btn-outline btn-outline--block">Apply</a>
-                        </div>
-
-                        <ul class="card-list">
-                           <li>Curated feed of security outbreaks</li>
-                           <li>Focus on dehyping and first principles understanding</li>
-                           <li>Weekly group calls with the principal</li>
-                           <li>Asynchronous Q&amp;A via email</li>
-                           <li>AI infrastructure security and crypto exploits covered natively</li>
-                           <li>Experimental access to 0-Day Watch platform</li>
+                        <ul class="card-list card-list--prose">
+                           <li><strong>Defensive intelligence.</strong></li>
+                           <li>I monitor and assess emerging exploitation capabilities, zero-day threats and shifts in the offensive landscape. I advise security and technology leadership on their strategic implications, helping them anticipate threats rather than react to them.</li>
                         </ul>
-                        <p class="tier-note"><a class="underline" href="/intelligence/alpha/index.html">Learn more</a></p>
                      </div>
 
                      <!-- PI -->
-                     <div class="tier-card">
+                     <div class="tier-card" id="pi">
                         <span class="tier-symbol">π</span>
-                        <div class="tier-name">Pi — Pattern Insight</div>
+                        <div class="tier-name">Pattern Intelligence</div>
 
-                        <div class="tier-price-block"></div>
-
-                        <div class="tier-actions">
-                           <a href="/application-form.html" target="_blank" class="btn-outline btn-outline--block">Apply</a>
-                        </div>
+                        <div class="tier-price-block">Quarterly retainer · $100,000</div>
 
                         <ul class="card-list card-list--prose">
-                           <li>Strategic advisory on applied attack surface modeling and exploit engineering research.</li>
-                           <li>Focus on AI integration and capability evaluation for vulnerability development.</li>
-                           <li>Scoped on deep abstract models that recur across systems; novel and active invariant violation patterns; and cutting edge applied techniques.</li>
-                           <li>Selective access to ongoing unpublished research and emerging methodologies.</li>
+                           <li><strong>Offensive intelligence.</strong></li>
+                           <li>I investigate emerging attack surfaces, exploitation primitives, architectural weaknesses and advances in offensive research, including AI-driven capabilities. I bring my research intelligence and technical judgment directly into your organization's vulnerability research strategy.</li>
                         </ul>
                      </div>
 
                      <!-- OMEGA -->
-                     <div class="tier-card">
+                     <div class="tier-card" id="omega">
                         <span class="tier-symbol">Ω</span>
-                        <div class="tier-name">Omega — Exclusive R&D</div>
+                        <div class="tier-name">Omega</div>
 
-                        <div class="tier-price-block"></div>
+                        <div class="tier-price-block">Terms by arrangement.</div>
 
-                        <div class="tier-actions">
-                           <a href="/contact.html" class="btn-outline btn-outline--block">Contact</a>
-                        </div>
-
-                        <ul class="card-list"></ul>
+                        <ul class="card-list card-list--prose">
+                           <li><strong>Bespoke research &amp; development.</strong></li>
+                           <li>I undertake original research and engineering against specific technological objectives that demand exceptional specialist expertise. Each engagement is individually structured around the problem, research scope and required reservation of my capacity.</li>
+                        </ul>
                      </div>
 
                   </div>
 
-                  <p class="mt-4 text-muted-body">Note: options listed are operational intelligence layers, not product tiers.</p>
+                  <!-- Closing -->
+                  <div class="row justify-content-center">
+                     <div class="col-lg-10 text-center">
+                        <p class="mt-5 text-muted-body">Institutional engagements are limited by my personal research capacity.</p>
+                        <p class="mt-4 mb-0">
+                           <a class="btn-outline" href="/contact.html">Inquire about availability</a>
+                        </p>
+                     </div>
+                  </div>
 
                </div>
             </div>
 
             <script src="/js/footer.js"></script>
-<div class="circular-text">
+            <div class="circular-text">
                <span id="rotated">1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 • 0 • 1 •</span>
             </div>
 
