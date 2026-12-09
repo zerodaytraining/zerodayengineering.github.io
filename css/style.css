@@ -2248,6 +2248,14 @@ hr {
   transition: .3s all ease;
 }
 
+/* Institutional Reach logo panel — uniform toned-down logos */
+.logo img {
+  -webkit-filter: grayscale(100%);
+  filter: grayscale(100%);
+  max-height: 32px;
+  width: auto;
+}
+
 .logo-v1 img {
   max-width: 150px;
 }
